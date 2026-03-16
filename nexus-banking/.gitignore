@@ -1,0 +1,8 @@
+build/
+*.o
+*.exe
+*.out
+nexus_banking
+.DS_Store
+data/*.dat
+data/*.json
